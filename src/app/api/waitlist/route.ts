@@ -66,7 +66,7 @@ export async function POST(request: NextRequest) {
 
     try {
       await getResend().emails.send({
-        from: "Red Century <hello@redcentury.co>",
+        from: "Red Century <perfect@redcentury.co>",
         to: email.toLowerCase().trim(),
         subject: "You\u2019re on the Red Century waitlist",
         html: `
@@ -98,7 +98,7 @@ export async function POST(request: NextRequest) {
       const notifyEmail = process.env.NOTIFY_EMAIL;
       if (notifyEmail) {
         await getResend().emails.send({
-          from: "Red Century <hello@redcentury.co>",
+          from: "Red Century <perfect@redcentury.co>",
           to: notifyEmail,
           subject: `New waitlist signup: ${email}`,
           html: `

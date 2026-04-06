@@ -177,10 +177,10 @@ export default function Home() {
           </div>
           <div className="text-center md:text-right">
             <a
-              href="mailto:hello@redcentury.co"
+              href="mailto:perfect@redcentury.co"
               className="text-[var(--color-muted)] text-xs hover:text-[var(--color-red)] transition-colors"
             >
-              hello@redcentury.co
+              perfect@redcentury.co
             </a>
           </div>
         </div>
